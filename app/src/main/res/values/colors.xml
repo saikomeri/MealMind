@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="warm_orange">#FF8C42</color>
+    <color name="warm_orange_light">#FFB380</color>
+    <color name="warm_orange_dark">#CC6A2E</color>
+    <color name="health_green">#4CAF50</color>
+    <color name="health_green_light">#81C784</color>
+    <color name="health_green_dark">#388E3C</color>
+    <color name="cream_bg">#FFF8F0</color>
+    <color name="dark_bg">#1A1A1A</color>
+    <color name="surface_dark">#2D2D2D</color>
+    <color name="text_primary">#2D2D2D</color>
+    <color name="text_secondary">#757575</color>
+</resources>
